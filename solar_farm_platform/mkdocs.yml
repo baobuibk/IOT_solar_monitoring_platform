@@ -1,0 +1,83 @@
+site_name: Solar Farm Cloud Platform
+site_description: Kiến trúc & chức năng của nền tảng cloud quản lý đa site solar farm
+site_author:
+docs_dir: docs
+
+theme:
+  name: material
+  language: vi
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Chuyển sang chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Chuyển sang chế độ sáng
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - toc.integrate
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Trang chủ: index.md
+  - Khảo sát thị trường:
+      - Tổng quan: survey/index.md
+      - Chi tiết các nền tảng: survey/platforms.md
+      - So sánh & bài học thiết kế: survey/comparison.md
+  - Kiến trúc hệ thống:
+      - Tổng quan kiến trúc: architecture/overview.md
+      - Mô hình dữ liệu (Domain Model): architecture/domain-model.md
+      - Data pipeline & tích hợp thiết bị: architecture/data-pipeline.md
+      - Tích hợp thiết bị & giao thức: architecture/device-integration.md
+      - Model Registry: architecture/model-registry.md
+      - Khả năng mở rộng cấu hình: architecture/extensibility.md
+      - Multi-tenancy & bảo mật: architecture/multi-tenancy-security.md
+      - Triển khai & vận hành: architecture/deployment.md
+  - Chức năng hệ thống:
+      - Quản lý Site & Thiết bị: features/site-device-management.md
+      - Giám sát & Dashboard: features/monitoring-dashboard.md
+      - Cảnh báo & Alarm: features/alarm-management.md
+      - Phân tích & Báo cáo: features/analytics-reporting.md
+      - Cấu hình & Mở rộng: features/configuration-extensibility.md
+      - Quản lý người dùng & phân quyền: features/user-access-management.md
+      - Tích hợp & API: features/integration-api.md
+  - User Stories:
+      - Tổng quan: user-stories/index.md
+      - Admin: user-stories/admin.md
+      - Installer: user-stories/installer.md
+      - "Detailed: Lắp đặt & Commissioning Site": user-stories/site-installation-detailed.md
+      - Site Technician: user-stories/site-technician.md
+      - Site Owner: user-stories/site-owner.md
+  - Giám sát cục bộ: local-monitoring.md
+  - Hiện trạng triển khai: implementation-status.md
+  - Mockup / Prototype: mockup.md
+  - Build & Chạy thử: build-and-run.md
+  - Lộ trình triển khai: roadmap.md

@@ -1,0 +1,7 @@
+site/
+.venv*/
+__pycache__/
+backend/runtime/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
